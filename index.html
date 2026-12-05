@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#192B50">
+
+		<title>Mis XV Años | Arely</title>
+
+		<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+		<link rel="stylesheet" href="./styles.css">
+		<script src="script.js" defer> </script>
+	</head>
+
+	<body class="bloqueado">
+
+		<!-- VENTANA DE BIENVENIDA -->
+
+		<div class="bienvenida" id="bienvenida"
+         role="dialog" aria-modal="true"
+         aria-labelledby="titulo-bienvenida">
+
+			<div class="tarjeta-bienvenida">
+
+				<h2 id="titulo-bienvenida">
+					Bienvenido a la invitación
+				</h2>
+
+				<p>Te invitamos a esta celebración especial</p>
+
+				<div class="datos-bienvenida">
+
+					<div class="dato-bienvenida">
+
+						<svg viewBox="0 0 24 24">
+							<circle cx="12" cy="7" r="4"/>
+							<path d="M4 22v-3a8 8 0 0 1 16 0v3"/>
+						</svg>
+
+						<span>Arely</span>
+
+					</div>
+
+					<div class="dato-bienvenida">
+
+						<svg viewBox="0 0 24 24">
+							<rect x="3" y="5" width="18" height="16" rx="2"/>
+							<path d="M3 10h18M7 2v6M17 2v6"/>
+						</svg>
+
+						<span>26 de diciembre de 2026</span>
+
+					</div>
+
+					<div class="dato-bienvenida">
+
+						<svg viewBox="0 0 24 24">
+							<circle cx="12" cy="12" r="9"/>
+							<path d="M12 6v6l4 3"/>
+						</svg>
+
+						<span>4:00 p. m.</span>
+
+					</div>
+
+				</div>
+
+				<button class="boton-abrir" id="abrir">
+					Ver invitación
+				</button>
+
+			</div>
+
+		</div>
+
+
+		<main class="invitacion" id="invitacion" inert>
+
+
+			<!-- PORTADA PRINCIPAL -->
+
+			<section class="portada">
+
+				<!-- IMAGEN 1: FONDO MARFIL -->
+
+				<img
+				src="img/img1.png"
+				class="fondo-portada"
+				alt=""
+				>
+
+
+				<!-- IMAGEN 3: FLORES SUPERIORES -->
+
+				<img
+				src="img/img2.jpg"
+				class="decoracion portada-ramillete"
+				alt=""
+				>
+
+
+				<!-- IMAGEN 2: FLOR GRANDE AZUL -->
+
+				<img
+				src="img/img2.png"
+				class="decoracion portada-flor"
+				alt=""
+				>
+
+
+				<!-- TEXTOS PRINCIPALES -->
+
+				<div class="portada-texto">
+
+					<p class="mis">Mis</p>
+
+					<h1 class="numero-xv">XV</h1>
+
+					<h2 class="nombre-arely">Arely</h2>
+					<h2 class="fecha-portada">26.Dic.26</h2>
+
+				</div>
+
+
+				<!-- IMAGEN 3: FLORES INFERIORES -->
+
+
+				<img
+				src="img/img2.png"
+				class="decoracion portada-ramillete-inferior"
+				alt=""
+				>
+
+			</section>
+
+
+			<!-- CUENTA REGRESIVA -->
+
+			<section class="seccion-cuenta">
+
+				<!-- IMAGEN 2: FLOR DECORATIVA -->
+
+				<img
+				src="img/img2.png"
+				class="decoracion flor-cuenta"
+				alt=""
+				>
+
+				<h2 class="titulo-faltan">Faltan</h2>
+
+				<div class="cuenta-regresiva">
+
+					<div class="tiempo">
+						<span id="dias">00</span>
+						<small>días</small>
+					</div>
+
+					<div class="tiempo">
+						<span id="horas">00</span>
+						<small>hrs</small>
+					</div>
+
+					<div class="tiempo">
+						<span id="minutos">00</span>
+						<small>min</small>
+					</div>
+
+					<div class="tiempo">
+						<span id="segundos">00</span>
+						<small>seg</small>
+					</div>
+
+				</div>
+
+
+				<!-- FOTOGRAFÍA CON MARCO -->
+
+				<div class="marco-fotografia">
+
+					<!-- IMAGEN 5: FOTOGRAFÍA PRINCIPAL -->
+
+					<img
+					src="img/img5.png"
+					class="fotografia"
+					alt="Imagen conmemorativa de los XV años de Arely"
+					>
+
+
+					<!-- IMAGEN 4: MARCO RECTANGULAR -->
+
+					<img
+					src="img/img4.png"
+					class="encaje-fotografia"
+					alt=""
+					>
+
+				</div>
+
+			</section>
+
+
+			<!-- PADRES Y PADRINOS -->
+
+			<section class="seccion-familia">
+
+				<p class="mensaje-introduccion">
+
+					Con la bendición de Dios
+					y el amor de mi familia,
+					tengo el honor de invitarte
+					a celebrar uno de los momentos
+					más especiales de mi vida.
+
+				</p>
+
+
+				<!-- TARJETA DE PADRES -->
+
+				<div class="tarjeta-familia">
+
+					<!-- IMAGEN 10: TEXTURA DE PAPEL -->
+
+					<img
+					src="img/img10.png"
+					class="textura-papel"
+					alt=""
+					>
+
+					<div class="contenido-familia">
+
+						<h2>Mis padres</h2>
+
+						<p class="nombre-familiar">
+							Gabriel Flores País
+						</p>
+
+						<span class="union">&amp;</span>
+
+						<p class="nombre-familiar">
+							Araceli Lara Castelan
+						</p>
+
+					</div>
+
+
+					<!-- IMAGEN 8: FLOR CREMA -->
+
+					<img
+					src="img/img8.png"
+					class="decoracion flor-familia"
+					alt=""
+					>
+
+				</div>
+
+
+				<!-- TARJETA DE PADRINOS -->
+
+				<div class="tarjeta-familia tarjeta-padrinos">
+
+					<!-- IMAGEN 10: TEXTURA DE PAPEL -->
+
+					<img
+					src="img/img10.png"
+					class="textura-papel"
+					alt=""
+					>
+
+					<div class="contenido-familia">
+
+						<h2>Mis padrinos</h2>
+
+						<p class="nombre-familiar">
+							Reymundo Rodriguez Sanchez
+						</p>
+
+						<span class="union">&amp;</span>
+
+						<p class="nombre-familiar">
+							Estela Trejo Vázquez
+						</p>
+
+					</div>
+
+
+					<!-- IMAGEN 7: SELLO DORADO -->
+
+					<img
+					src="img/img7.png"
+					class="decoracion sello-familia"
+					alt=""
+					>
+
+				</div>
+
+				<p class="mensaje-familia">
+
+					Hay momentos inolvidables
+					que se guardan en el corazón
+					para siempre.
+
+					<br><br>
+
+					Quiero compartir este día
+					tan especial contigo.
+
+				</p>
+
+			</section>
+
+
+	
+
+
+			<!-- CEREMONIA RELIGIOSA -->
+
+			<section class="seccion-eventos">
+
+				<article class="papel-ceremonia">
+
+					<!-- IMAGEN 10: FONDO DE PAPEL -->
+
+					<img
+					src="img/img10.jpg"
+					class="textura-papel"
+					alt=""
+					>
+
+
+					<!-- IMAGEN 9: IGLESIA -->
+
+					<img
+					src="img/img9.png"
+					class="ilustracion-iglesia"
+					alt="Ilustración de una iglesia"
+					>
+
+					<div class="informacion-ceremonia">
+
+						<h2 class="titulo-evento">
+							Ceremonia
+						</h2>
+
+						<p>4:00 p. m.</p>
+
+						<p>Parroquia de Santa Inés</p>
+
+						<p>Zacatelco, Tlaxcala</p>
+
+
+						<!-- UBICACIÓN DE LA IGLESIA -->
+
+						<a
+						href="https://www.google.com/maps/search/?api=1&query=Parroquia+Santa+Ines+Zacatelco+Tlaxcala+Mexico"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="boton-floral boton-ubicacion">
+
+						Ver ubicación
+
+						<!-- IMAGEN 8 -->
+
+						<img
+						src="img/img8.png"
+						class="flor-boton"
+						alt=""
+						>
+
+						</a>
+
+					</div>
+
+				</article>
+
+
+				<!-- RECEPCIÓN -->
+
+				<div class="composicion-recepcion">
+
+					<!-- IMAGEN 3: RAMILLETE -->
+
+					<img
+					src="img/img2.png"
+					class="decoracion ramillete-recepcion"
+					alt=""
+					>
+
+
+					<!-- IMAGEN 2: FLOR AZUL -->
+
+					<img
+					src="img/img2.png"
+					class="decoracion flor-recepcion"
+					alt=""
+					>
+
+
+					<!-- IMAGEN 7: SELLO DORADO -->
+
+					<img
+					src="img/img7.png"
+					class="decoracion sello-recepcion"
+					alt=""
+					>
+
+					<article class="tarjeta-recepcion">
+
+						<!-- IMAGEN 6: ENCAJE CIRCULAR -->
+
+						<img
+						src="img/img6.png"
+						class="encaje-recepcion"
+						alt=""
+						>
+
+						<div class="informacion-recepcion">
+
+							<h2 class="titulo-evento">
+								Recepción
+							</h2>
+
+							<p>Casa</p>
+
+							<p>Calle Esperanza #16</p>
+
+							<p>Segunda Sección</p>
+
+							<p>Zacatelco, Tlaxcala</p>
+
+
+							<!-- UBICACIÓN DE LA CASA -->
+
+							<a
+							href="https://www.google.com/maps/search/?api=1&query=Calle+Esperanza+16+Segunda+Seccion+Zacatelco+Tlaxcala+Mexico"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="boton-floral boton-casa">
+
+							Ver ubicación
+
+							<!-- IMAGEN 8 -->
+
+							<img
+							src="img/img8.png"
+							class="flor-boton"
+							alt=""
+							>
+
+							</a>
+
+						</div>
+
+					</article>
+
+				</div>
+
+			</section>
+
+
+		
+
+			
+
+				
+					<!-- IMAGEN 8: FLOR DEL BOTÓN -->
+
+					<img
+					src="img/img8.png"
+					class="flor-boton"
+					alt=""
+					>
+
+				</button>
+
+			</section>
+
+
+			<!-- DESPEDIDA -->
+
+			<footer class="pie-pagina">
+
+				<p>¡Gracias por acompañarme!</p>
+
+				<h2>Arely</h2>
+
+				<small>Mis XV años</small>
+
+
+				<!-- IMAGEN 3: FLORES FINALES -->
+
+				<img
+				src="img/img3.png"
+				class="decoracion flores-finales"
+				alt=""
+				>
+
+			</footer>
+
+		</main>
+
+
+
+
+
+		<!-- MÚSICA DE FONDO -->
+
+		<audio id="musica" loop preload="none">
+
+			<source
+			src="audio/musica.mp3.mpeg"
+			type="audio/mpeg"
+			>
+
+		</audio>
+
+		<button
+        class="boton-musica"
+        id="boton-musica"
+        aria-label="Reproducir música"
+        aria-pressed="false"
+        hidden>
+
+			♫
+
+		</button>
+
+	</body>
+</html>
